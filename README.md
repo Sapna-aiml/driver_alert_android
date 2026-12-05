@@ -11,7 +11,7 @@ This repository is the **Android package** of our web app. The app itself lives 
 **Team:** Sapna Sambare, Vaishnavi Gurde, Sheetal Tilak, Shradhha Tilak
 **Branch:** Artificial Intelligence and Machine Learning
 **Guide:** Mrs. Priyanka Saxena
-**Android packaging:** <senior's name>
+
 
 ---
 
