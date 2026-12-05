@@ -1,0 +1,11 @@
+{
+  "appId": "com.driveralert.app",
+  "appName": "Driver Alert",
+  "webDir": "www",
+  "backgroundColor": "#FDFBF5",
+  "android": { "allowMixedContent": false },
+  "plugins": {
+    "CapacitorHttp": { "enabled": true },
+    "SplashScreen": { "launchShowDuration": 0 }
+  }
+}
