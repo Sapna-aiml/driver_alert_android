@@ -1,7 +1,0 @@
-<?xml version='1.0' encoding='utf-8'?>
-<resources>
-    <string name="app_name">Driver Alert</string>
-    <string name="title_activity_main">Driver Alert</string>
-    <string name="package_name">com.driveralert.app</string>
-    <string name="custom_url_scheme">com.driveralert.app</string>
-</resources>
